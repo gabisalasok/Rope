@@ -1,0 +1,5 @@
+Contact: [WHATSAPP O CORREO REAL]
+Canonical: https://gabisalasok.github.io/Rope/.well-known/security.txt
+Policy: https://github.com/gabisalasok/Rope
+Preferred-Languages: es, en
+Expires: 2027-12-21T00:00:00.000Z
