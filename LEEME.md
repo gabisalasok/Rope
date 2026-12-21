@@ -26,7 +26,7 @@ Sitio estático armado con identidad propia de **ROPE Skate & Rock**, siguiendo 
 | **Best Practices** | **100** | **100** |
 | **SEO** | **100** | **100** |
 | **Agentic Browsing** | **100** | **100** |
-| FCP / LCP / TBT / CLS | `0.9 s / 1.7 s / 20 ms / 0` | `0.4 s / 0.4 s / 0 ms / 0.001` |
+| FCP / LCP / TBT / CLS | `0.9 s / 1.7 s / 30 ms / 0` | `0.4 s / 0.5 s / 0 ms / 0.001` |
 | `csp-xss`, `image-delivery-insight`, `valid-source-maps`, `label-content-name-mismatch` | **Todos en verde (1.0)** | **Todos en verde (1.0)** |
 
 ---
@@ -41,20 +41,13 @@ Sitio estático armado con identidad propia de **ROPE Skate & Rock**, siguiendo 
 
 ---
 
-## Pendientes antes de publicar
+## Contacto configurado
 
-Revisá estos marcadores visibles en amarillo dentro de `index.html`, `js/main.js` y `.well-known/security.txt`:
-
-1. **`[WHATSAPP REAL]`** — Reemplazar en `index.html` (`#contacto`), en `.well-known/security.txt` (`[WHATSAPP O CORREO REAL]`) y completar `const WA_NUMBER = '549...'` al principio de `js/main.js` con tu número con código de país (sin `+` ni espacios) para que los botones de **"Encargar prenda"** abran directo tu chat con el modelo elegido prellenado. Si modificás `js/main.js` o `css/styles.css`, recordá subir `?v=20261221a`.
-2. **`[INSTAGRAM REAL]`** — Colocar tu `@usuario` y enlace real en `#contacto`.
-
-## Por validar
-
-- **Precios y regla de 2 prendas:** Prendas publicadas a **$30.000** (stock real: 20 u.) con regla transparente de **2 prendas por $50.000** en Formosa o **2 por $60.000 con envío incluido** (sin tachados ni descuentos simulados).
-- **Nombres de prendas en Ropa:** Los archivos [Rope Bomber Black.webp](Resources/Rope%20Bomber%20Black.webp) y [Rope Bomber White.webp](Resources/Rope%20Bomber%20White.webp) quedaron como **Remera Tag Negra** y **Remera Tag Blanca**.
+- **WhatsApp:** `+54 9 11 2386-9607` (`WA_NUMBER = '5491123869607'` en `js/main.js`, enlaces directos en `index.html` y `.well-known/security.txt`).
+- **Instagram:** [`@wearerope2026`](https://www.instagram.com/wearerope2026/) (`#contacto` y JSON-LD `sameAs`).
 
 ---
 
 ## Cómo actualizar estilos o scripts
 
-Si editás `css/styles.css` o `js/main.js`, guardá con saltos `LF` y subí el parámetro de caché en `index.html` (`?v=20261221a` → `?v=20261222a`).
+Si editás `css/styles.css` o `js/main.js`, guardá con saltos `LF` y subí el parámetro de caché en `index.html` (`?v=20261221b` → `?v=20261222a`).

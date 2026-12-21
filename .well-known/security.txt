@@ -1,4 +1,5 @@
-Contact: [WHATSAPP O CORREO REAL]
+Contact: https://wa.me/5491123869607
+Contact: https://www.instagram.com/wearerope2026/
 Canonical: https://gabisalasok.github.io/Rope/.well-known/security.txt
 Policy: https://github.com/gabisalasok/Rope
 Preferred-Languages: es, en

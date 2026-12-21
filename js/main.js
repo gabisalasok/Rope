@@ -10,8 +10,8 @@
   const hasGSAP = typeof window.gsap !== 'undefined' && typeof window.ScrollTrigger !== 'undefined';
   const safe = (fn) => { try { fn(); } catch (e) { console.warn('[rope]', e); } };
 
-  // Reemplazar con el número real de WhatsApp con código de país (solo dígitos, ej. 54911XXXXXXXX)
-  const WA_NUMBER = '';
+  // WhatsApp oficial de ROPE (código de país + área + número, solo dígitos)
+  const WA_NUMBER = '5491123869607';
 
   const M = {
     ease: 'power4.out',
